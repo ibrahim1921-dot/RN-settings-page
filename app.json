@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "RNList",
-    "slug": "RNList",
+    "name": "RN Forms",
+    "slug": "RNForm",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "rnlist",
+    "scheme": "rnform",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
